@@ -1,0 +1,80 @@
+{
+  "category": {
+    "id": "museums",
+    "title": "Museums",
+    "city_region": "Noord-Brabant, Netherlands",
+    "image": "images/01_Het_Noordbrabants_Museum.jpg"
+  },
+  "items": [
+    {
+      "id": 1,
+      "title": "Het Noordbrabants Museum",
+      "city": "'s-Hertogenbosch",
+      "description": "Art museum in the former governor's palace; Van Gogh & Brabant masters.",
+      "image": "images/01_Het_Noordbrabants_Museum.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Van Abbemuseum",
+      "city": "Eindhoven",
+      "description": "Leading modern & contemporary art museum.",
+      "image": "images/02_Van_Abbemuseum.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Stedelijk Museum Breda",
+      "city": "Breda",
+      "description": "City museum on the history and art of Breda.",
+      "image": "images/03_Stedelijk_Museum_Breda.jpg"
+    },
+    {
+      "id": 4,
+      "title": "De Pont Museum",
+      "city": "Tilburg",
+      "description": "Contemporary art in a former wool-spinning mill.",
+      "image": "images/04_De_Pont_Museum.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Philips Museum",
+      "city": "Eindhoven",
+      "description": "Birthplace of Philips; history of the electronics company.",
+      "image": "images/05_Philips_Museum.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Textielmuseum",
+      "city": "Tilburg",
+      "description": "Working textile museum with a live TextielLab.",
+      "image": "images/06_Textielmuseum.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Designhuis",
+      "city": "Eindhoven",
+      "description": "Design exhibition centre in the city heart.",
+      "image": "images/07_Designhuis.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Vincent van GoghHuis",
+      "city": "Zundert",
+      "description": "Art centre at Van Gogh's birthplace.",
+      "image": "images/08_Vincent_van_GoghHuis.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Het Markiezenhof",
+      "city": "Bergen op Zoom",
+      "description": "Late-Gothic city palace and museum.",
+      "image": "images/09_Het_Markiezenhof.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Natuurmuseum Brabant",
+      "city": "Tilburg",
+      "description": "Natural history museum of the Brabant region.",
+      "image": "images/10_Natuurmuseum_Brabant.jpg"
+    }
+  ]
+}

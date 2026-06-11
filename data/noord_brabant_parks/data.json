@@ -1,0 +1,80 @@
+{
+  "category": {
+    "id": "parks",
+    "title": "Parks",
+    "city_region": "Noord-Brabant, Netherlands",
+    "image": "images/01_Nationaal_Park_De_Biesbosch.jpg"
+  },
+  "items": [
+    {
+      "id": 1,
+      "title": "Nationaal Park De Biesbosch",
+      "city": "Werkendam",
+      "description": "One of Europe's largest freshwater tidal wetlands; creeks, willow forests and canoe routes.",
+      "image": "images/01_Nationaal_Park_De_Biesbosch.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Nationaal Park De Loonse en Drunense Duinen",
+      "city": "Loon op Zand",
+      "description": "Vast inland sand drifts known as the 'Brabant Sahara', with heath and pine forest.",
+      "image": "images/02_Nationaal_Park_De_Loonse_en_Drunense_Duinen.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Nationaal Park De Groote Peel",
+      "city": "Ospel",
+      "description": "A raised bog reserve on the Brabant-Limburg border, famous for birdlife.",
+      "image": "images/03_Nationaal_Park_De_Groote_Peel.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Landschapspark De Maashorst",
+      "city": "Uden",
+      "description": "The largest contiguous nature reserve in Brabant, with heath, woods and wild bison and tauros.",
+      "image": "images/04_Landschapspark_De_Maashorst.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Landgoed Huis ten Bosch / Mastbos",
+      "city": "Breda",
+      "description": "One of the oldest planted forests in the Netherlands, with stately beech lanes.",
+      "image": "images/05_Landgoed_Huis_ten_Bosch.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Stadspark Valkenberg",
+      "city": "Breda",
+      "description": "Historic city park in central Breda, dating to the 16th century.",
+      "image": "images/06_Stadspark_Valkenberg.jpg"
+    },
+    {
+      "id": 7,
+      "title": "Genneper Parken",
+      "city": "Eindhoven",
+      "description": "Large green recreation area with woods, a watermill and open-air museum.",
+      "image": "images/07_Genneper_Parken.jpg"
+    },
+    {
+      "id": 8,
+      "title": "Het Groene Woud",
+      "city": "Boxtel",
+      "description": "National landscape of woods, meadows and streams between Den Bosch, Tilburg and Eindhoven.",
+      "image": "images/08_Het_Groene_Woud.jpg"
+    },
+    {
+      "id": 9,
+      "title": "Wilhelminapark",
+      "city": "Tilburg",
+      "description": "Elegant 19th-century city park with ponds and monumental trees.",
+      "image": "images/09_Wilhelminapark.jpg"
+    },
+    {
+      "id": 10,
+      "title": "Park Meerland",
+      "city": "Eindhoven",
+      "description": "Modern recreational park with water features and walking paths.",
+      "image": "images/10_Park_Meerland.jpg"
+    }
+  ]
+}

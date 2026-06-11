@@ -1,0 +1,83 @@
+<resources>
+    <string name="app_name">30 days</string>
+
+    <string name="museum_1_title">Het Noordbrabants Museum</string>
+    <string name="museum_1_city">\'s-Hertogenbosch</string>
+    <string name="museum_1_description">Art museum in the former governor\'s palace; Van Gogh &amp; Brabant masters.</string>
+
+    <string name="museum_2_title">Van Abbemuseum</string>
+    <string name="museum_2_city">Eindhoven</string>
+    <string name="museum_2_description">Leading modern &amp; contemporary art museum.</string>
+
+    <string name="museum_3_title">Stedelijk Museum Breda</string>
+    <string name="museum_3_city">Breda</string>
+    <string name="museum_3_description">City museum on the history and art of Breda.</string>
+
+    <string name="museum_4_title">De Pont Museum</string>
+    <string name="museum_4_city">Tilburg</string>
+    <string name="museum_4_description">Contemporary art in a former wool-spinning mill.</string>
+
+    <string name="museum_5_title">Philips Museum</string>
+    <string name="museum_5_city">Eindhoven</string>
+    <string name="museum_5_description">Birthplace of Philips; history of the electronics company.</string>
+
+    <string name="museum_6_title">Textielmuseum</string>
+    <string name="museum_6_city">Tilburg</string>
+    <string name="museum_6_description">Working textile museum with a live TextielLab.</string>
+
+    <string name="museum_7_title">Designhuis</string>
+    <string name="museum_7_city">Eindhoven</string>
+    <string name="museum_7_description">Design exhibition centre in the city heart.</string>
+
+    <string name="museum_8_title">Vincent van GoghHuis</string>
+    <string name="museum_8_city">Zundert</string>
+    <string name="museum_8_description">Art centre at Van Gogh\'s birthplace.</string>
+
+    <string name="museum_9_title">Het Markiezenhof</string>
+    <string name="museum_9_city">Bergen op Zoom</string>
+    <string name="museum_9_description">Late-Gothic city palace and museum.</string>
+
+    <string name="museum_10_title">Natuurmuseum Brabant</string>
+    <string name="museum_10_city">Tilburg</string>
+    <string name="museum_10_description">Natural history museum of the Brabant region.</string>
+
+    <string name="park_1_title">Nationaal Park De Biesbosch</string>
+    <string name="park_1_city">Werkendam</string>
+    <string name="park_1_description">One of Europe\'s largest freshwater tidal wetlands; creeks, willow forests and canoe routes.</string>
+
+    <string name="park_2_title">Nationaal Park De Loonse en Drunense Duinen</string>
+    <string name="park_2_city">Loon op Zand</string>
+    <string name="park_2_description">Vast inland sand drifts known as the \'Brabant Sahara\', with heath and pine forest.</string>
+
+    <string name="park_3_title">Nationaal Park De Groote Peel</string>
+    <string name="park_3_city">Ospel</string>
+    <string name="park_3_description">A raised bog reserve on the Brabant-Limburg border, famous for birdlife.</string>
+
+    <string name="park_4_title">Landschapspark De Maashorst</string>
+    <string name="park_4_city">Uden</string>
+    <string name="park_4_description">The largest contiguous nature reserve in Brabant, with heath, woods and wild bison and tauros.</string>
+
+    <string name="park_5_title">Landgoed Huis ten Bosch / Mastbos</string>
+    <string name="park_5_city">Breda</string>
+    <string name="park_5_description">One of the oldest planted forests in the Netherlands, with stately beech lanes.</string>
+
+    <string name="park_6_title">Stadspark Valkenberg</string>
+    <string name="park_6_city">Breda</string>
+    <string name="park_6_description">Historic city park in central Breda, dating to the 16th century.</string>
+
+    <string name="park_7_title">Genneper Parken</string>
+    <string name="park_7_city">Eindhoven</string>
+    <string name="park_7_description">Large green recreation area with woods, a watermill and open-air museum.</string>
+
+    <string name="park_8_title">Het Groene Woud</string>
+    <string name="park_8_city">Boxtel</string>
+    <string name="park_8_description">National landscape of woods, meadows and streams between Den Bosch, Tilburg and Eindhoven.</string>
+
+    <string name="park_9_title">Wilhelminapark</string>
+    <string name="park_9_city">Tilburg</string>
+    <string name="park_9_description">Elegant 19th-century city park with ponds and monumental trees.</string>
+
+    <string name="park_10_title">Park Meerland</string>
+    <string name="park_10_city">Eindhoven</string>
+    <string name="park_10_description">Modern recreational park with water features and walking paths.</string>
+</resources>
